@@ -14,5 +14,5 @@ node render.mjs <spec.json> <outDir>
 ```
 
 ## Quy tắc caption
-- KHÔNG ghi "Run by @impmarketing" hay tag @impmarketing (handle đó thuộc một tài khoản khác, không phải IMP).
+- Không ghi "Run by IMP" trong caption. Page chính của IMP là @impmarketingagency; tuyệt đối không dùng @impmarketing (tài khoản khác). Collab post dùng @impmarketingagency.
 - Không gắn chữ "by IMP" trên ảnh/video.
