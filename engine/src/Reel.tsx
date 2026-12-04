@@ -42,7 +42,7 @@ export const Reel: React.FC<ReelProps> = ({ page, handle, beats, cta, music, bea
         </AbsoluteFill>
       </Sequence>
       <AbsoluteFill style={{ top: 'auto', bottom: 150, height: 60, left: 110, right: 110, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-        <span style={{ fontFamily: BODY, fontWeight: 600, fontSize: 32, color: f >= ctaStart ? '#fff' : t.mut }}>{handle ?? t.handle} · by IMP</span>
+        <span style={{ fontFamily: BODY, fontWeight: 600, fontSize: 32, color: f >= ctaStart ? '#fff' : t.mut }}>{handle ?? t.handle}</span>
         
       </AbsoluteFill>
     </AbsoluteFill>

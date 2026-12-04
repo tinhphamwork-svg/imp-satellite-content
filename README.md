@@ -12,3 +12,7 @@ Engine render motion text (Reel 9:16, carousel 4:5) cho các page Instagram vệ
 cd engine && npm ci
 node render.mjs <spec.json> <outDir>
 ```
+
+## Quy tắc caption
+- KHÔNG ghi "Run by @impmarketing" hay tag @impmarketing (handle đó thuộc một tài khoản khác, không phải IMP).
+- Không gắn chữ "by IMP" trên ảnh/video.

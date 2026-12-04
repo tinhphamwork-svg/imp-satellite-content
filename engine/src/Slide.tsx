@@ -24,7 +24,7 @@ export const Slide: React.FC<SlideProps> = ({ page, handle, kind, label, title, 
         {body ? <div style={{ fontFamily: BODY, fontSize: 38, lineHeight: 1.4, color: dark ? '#cfd6dd' : t.mut, marginTop: 40, whiteSpace: 'pre-line' }}>{body}</div> : null}
       </div>
       <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: BODY, fontSize: 28, color: dark ? '#cfd6dd' : t.mut }}>
-        <span>{handle ?? t.handle} · by IMP</span><span>{kind === 'cover' ? 'Swipe →' : kind === 'end' ? '' : 'Save this'}</span>
+        <span>{handle ?? t.handle}</span><span>{kind === 'cover' ? 'Swipe →' : kind === 'end' ? '' : 'Save this'}</span>
       </div>
     </AbsoluteFill>
   );
