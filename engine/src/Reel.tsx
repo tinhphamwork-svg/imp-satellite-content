@@ -2,10 +2,11 @@ import React from 'react';
 import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { PAGES, HEAD, BODY } from './themes';
 import { Hl } from './Hl';
+import { Viz, VizSpec } from './Viz';
 
-export type ReelProps = { page: string; handle?: string; beats: { text: string; sub?: string; big?: boolean }[]; cta: string; music?: string; beatFrames?: number };
+export type ReelProps = { page: string; handle?: string; beats: { text: string; sub?: string; big?: boolean; viz?: VizSpec }[]; cta: string; music?: string; beatFrames?: number };
 
-const Beat: React.FC<{ text: string; sub?: string; big?: boolean; t: any }> = ({ text, sub, big, t }) => {
+const Beat: React.FC<{ text: string; sub?: string; big?: boolean; viz?: VizSpec; t: any }> = ({ text, sub, big, viz, t }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   const s = spring({ frame: f, fps, config: { damping: 14, stiffness: 160 } });
   const y = interpolate(s, [0, 1], [60, 0]);
@@ -15,6 +16,7 @@ const Beat: React.FC<{ text: string; sub?: string; big?: boolean; t: any }> = ({
         <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: big ? 132 : 92, lineHeight: 1.04, color: t.ink, letterSpacing: '-0.02em', whiteSpace: 'pre-line' }}>
           <Hl text={text} color={t.accent} />
         </div>
+        {viz ? <div style={{ marginTop: 56 }}><Viz v={viz} t={t} p={interpolate(f, [6, 50], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })} /></div> : null}
         {sub ? <div style={{ fontFamily: BODY, fontSize: 44, lineHeight: 1.35, color: t.mut, marginTop: 36, whiteSpace: 'pre-line',
           opacity: interpolate(f, [8, 18], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>{sub}</div> : null}
       </div>
