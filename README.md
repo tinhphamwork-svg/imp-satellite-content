@@ -16,3 +16,4 @@ node render.mjs <spec.json> <outDir>
 ## Quy tắc caption
 - Không ghi "Run by IMP" trong caption. Page chính của IMP là @impmarketingagency; tuyệt đối không dùng @impmarketing (tài khoản khác). Collab post dùng @impmarketingagency.
 - Không gắn chữ "by IMP" trên ảnh/video.
+- Tháng 12/2026: KHÔNG dùng CTA "Comment TỪ KHOÁ" (SHOPIFY/MARGIN/SCALE) trong caption hay slide cuối. CTA mềm: save, share, follow, câu hỏi mở; bài Tool có thể ghi "link in bio".
