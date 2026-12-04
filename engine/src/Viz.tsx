@@ -83,7 +83,7 @@ export const Viz: React.FC<{ v: VizSpec; t: PageTheme; p?: number; dark?: boolea
   const box = (s: { title: string; value: string; note?: string }, hl: boolean, i: number) => (
     <div style={{ flex: 1, padding: 36, borderRadius: 20, background: hl ? t.accent : track, color: hl ? '#fff' : fg, opacity: ease(p, i, 2) }}>
       <div style={{ fontFamily: BODY, fontSize: 30, opacity: 0.85 }}>{s.title}</div>
-      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: 96, lineHeight: 1, margin: '16px 0' }}>{s.value}</div>
+      <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: s.value.length > 4 ? 76 : 96, lineHeight: 1, margin: '16px 0', whiteSpace: 'nowrap' }}>{s.value}</div>
       {s.note ? <div style={{ fontFamily: BODY, fontSize: 26, opacity: 0.85 }}>{s.note}</div> : null}
     </div>
   );
