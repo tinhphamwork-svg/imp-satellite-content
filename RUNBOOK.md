@@ -1,0 +1,42 @@
+# RUNBOOK: đăng bài tự động cho page vệ tinh
+
+Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức, tracking) nằm ở repo PRIVATE `tinhphamwork-svg/imp-satellite-brain`.
+
+## Mỗi lần chạy (1 page)
+1. Clone `imp-satellite-content` (engine) và `imp-satellite-brain` (nội dung), depth 1.
+2. Đọc `<page>/03-plans/YYYY-MM.md`, tìm dòng có ngày hôm nay (giờ ET, định dạng DD/MM).
+   - Không có dòng → dừng, báo "no post today".
+   - Trạng thái đã là "✅ Đã đăng" → dừng (chống đăng trùng).
+   - Kiểm tra thêm Windsor: nếu đã có media đăng trong 20 giờ qua với cùng chủ đề → dừng.
+3. Đọc `<page>/00-social-guideline.md`, `<page>/01-strategy.md`, các file trong cột Tư liệu.
+4. Viết spec JSON (xem `specs-format` bên dưới) + caption (tiếng Anh).
+   - Chỉ dùng số liệu có trong kho kiến thức, ghi nguồn ở slide cuối và cuối caption.
+   - Mỗi bài có ít nhất 1 biểu đồ (waterfall / bars / stat / list / compare).
+   - Reel: 5–7 beat, 20–45 giây. Carousel: 5–8 slide, slide 1 hook, slide cuối nguồn + CTA mềm.
+   - Trial Reel: dựng lại bài tốt nhất tuần với hook mới, `trial_params.graduation_strategy = SS_PERFORMANCE`.
+5. `cd engine && npm ci` (lần đầu) rồi `node render.mjs spec.json out/`.
+6. Kiểm tra: xem 1–2 khung hình/slide; chữ không tràn, không lỗi.
+7. Đưa file lên nhánh `media` (orphan), tên ngẫu nhiên 16 hex, thư mục `m/`. Push. Chờ ~90 giây cho Pages.
+8. Đăng qua Windsor `execute_action` connector `instagram`:
+   - Reel: `create_video_post` (video_url, cover_url, caption, share_to_feed true)
+   - Carousel: `create_carousel_post` (items có alt_text)
+   - Ảnh đơn: `create_image_post`
+9. Xoá sạch nhánh `media` (orphan commit chỉ còn `.nojekyll` + `index.html`, force push).
+10. Cập nhật dòng trong plan: "✅ Đã đăng · media <id>", lưu caption vào `<page>/04-posts/YYYY-MM-DD-<slug>.md`. Commit + push repo brain.
+11. Lỗi ở bất kỳ bước nào: không thử đăng lại quá 1 lần; ghi lỗi vào `<page>/05-tracking.md` mục "Sự cố" và dừng.
+
+## Quy tắc cứng
+- Tháng 12/2026: không CTA "Comment TỪ KHOÁ". CTA mềm: save, share, follow, câu hỏi mở; bài Tool ghi "link in bio".
+- Không ghi "Run by IMP". Không bao giờ dùng @impmarketing. Page IMP đúng: @impmarketingagency (chỉ dùng cho collab khi plan ghi rõ).
+- Không hứa thu nhập, không giật tít, không bịa số.
+- Không commit nội dung/plan vào repo public này.
+
+## Account Windsor
+| Page | Handle | Account id | Link bio |
+|---|---|---|---|
+| Amazon → Shopify | @amazon2shopify.imp | 17841467328654780 | https://profit.impmarketing.co |
+
+## specs-format
+Reel: `{"page":"amazon","type":"reel","reel":{"music":"<file in engine/public/music>","beats":[{"text":"…*hl*…","sub":"…","big":true,"viz":{…}}],"cta":"…"}}`
+Carousel/ảnh đơn: `{"page":"amazon","type":"carousel","slides":[{"kind":"cover|point|quote|end","label":"…","title":"…","body":"…","viz":{…}}]}` (ảnh đơn = 1 slide kind "point")
+viz: waterfall {start,steps[{label,value}],unit,endLabel} · bars {items[{label,value,hl}],unit,max} · stat {value,label,from} · list {items,mark:check|x|num} · compare {left{title,value,note},right{…}}
