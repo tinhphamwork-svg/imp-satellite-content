@@ -26,6 +26,9 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 11. Lỗi ở bất kỳ bước nào: không thử đăng lại quá 1 lần; ghi lỗi vào `<page>/05-tracking.md` mục "Sự cố" và dừng.
 
 ## Quy tắc cứng
+- Giá trị trước tiên: mỗi bài phải giúp người xem hiểu hoặc làm được điều gì đó (số liệu, cách làm, checklist).
+- Trung lập, tôn trọng mọi nền tảng (Amazon, Meta...) và brand/agency khác. Không chê, không mỉa mai, không doạ, không gây war, không câu từ dễ gây hiểu lầm. Với page Amazon: Amazon là kênh tốt, Shopify là kênh bổ sung.
+- Không dùng số liệu đang bị tranh cãi/bị nền tảng phản bác.
 - Tháng 12/2026: không CTA "Comment TỪ KHOÁ". CTA mềm: save, share, follow, câu hỏi mở; bài Tool ghi "link in bio".
 - Không ghi "Run by IMP". Không bao giờ dùng @impmarketing. Page IMP đúng: @impmarketingagency (chỉ dùng cho collab khi plan ghi rõ).
 - Không hứa thu nhập, không giật tít, không bịa số.
