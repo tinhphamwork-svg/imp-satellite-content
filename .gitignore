@@ -1,0 +1,8 @@
+node_modules/
+engine/out/
+.env
+*.env
+secrets/
+specs/
+content/
+posts/
