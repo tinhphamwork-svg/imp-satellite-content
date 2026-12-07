@@ -39,7 +39,7 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 | Page | Handle | Account id | Link bio |
 |---|---|---|---|
 | Amazon → Shopify | @amazon2shopify.imp | 17841467328654780 | https://profit.impmarketing.co |
-| Ecom Finance | @HANDLE_TBD | ID_TBD (chưa kết nối Windsor) | https://profit.impmarketing.co/margin |
+| Ecom Finance | @ecom.realmargin | 17841441493572798 | https://profit.impmarketing.co/margin |
 
 ## Page Ecom Finance (01-ecom-finance, engine page "finance"): format Q&A
 - Hook = câu hỏi trong cột "Câu hỏi (hook)" của plan, giữ nguyên ý, ≤12 từ.
