@@ -30,6 +30,7 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 - Trung lập, tôn trọng mọi nền tảng (Amazon, Meta...) và brand/agency khác. Không chê, không mỉa mai, không doạ, không gây war, không câu từ dễ gây hiểu lầm. Với page Amazon: Amazon là kênh tốt, Shopify là kênh bổ sung.
 - Không dùng số liệu đang bị tranh cãi/bị nền tảng phản bác.
 - Tháng 12/2026: không CTA "Comment TỪ KHOÁ". CTA mềm: save, share, follow, câu hỏi mở; bài Tool ghi "link in bio".
+  - Ngoại lệ page Ecom Finance: bài đánh dấu 🎯 trong plan dùng "Comment MARGIN" CHỈ KHI plan có dòng `ManyChat: READY`. Chưa có dòng đó → dùng "Free margin calculator: link in bio" (link profit.impmarketing.co/margin).
 - Không ghi "Run by IMP". Không bao giờ dùng @impmarketing. Page IMP đúng: @impmarketingagency (chỉ dùng cho collab khi plan ghi rõ).
 - Không hứa thu nhập, không giật tít, không bịa số.
 - Không commit nội dung/plan vào repo public này.
@@ -38,6 +39,16 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 | Page | Handle | Account id | Link bio |
 |---|---|---|---|
 | Amazon → Shopify | @amazon2shopify.imp | 17841467328654780 | https://profit.impmarketing.co |
+| Ecom Finance | @HANDLE_TBD | ID_TBD (chưa kết nối Windsor) | https://profit.impmarketing.co/margin |
+
+## Page Ecom Finance (01-ecom-finance, engine page "finance"): format Q&A
+- Hook = câu hỏi trong cột "Câu hỏi (hook)" của plan, giữ nguyên ý, ≤12 từ.
+- Beat/slide 2 = câu trả lời ngắn (cột "Trả lời ngắn"). Không vòng vo.
+- Giữa: 3–5 ý, mỗi ý 1 số/công thức, dùng đúng loại minh hoạ ở cột "Minh hoạ".
+- Gần cuối: "Do this this week: …" (1–3 hành động).
+- Kết (bài thường): "What finance question should we answer next? Drop it below."
+- Caption: câu hỏi → trả lời 1 dòng → 3–5 gạch đầu dòng → Source: … → CTA → 3–5 hashtag ngách.
+- Reel hiện chưa có voice over (engine chỉ có nhạc + chữ động). Chữ trên màn hình phải tự đọc hiểu được.
 
 ## specs-format
 Reel: `{"page":"amazon","type":"reel","reel":{"music":"<file in engine/public/music>","beats":[{"text":"…*hl*…","sub":"…","big":true,"viz":{…}}],"cta":"…"}}`
