@@ -29,8 +29,7 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 - Giá trị trước tiên: mỗi bài phải giúp người xem hiểu hoặc làm được điều gì đó (số liệu, cách làm, checklist).
 - Trung lập, tôn trọng mọi nền tảng (Amazon, Meta...) và brand/agency khác. Không chê, không mỉa mai, không doạ, không gây war, không câu từ dễ gây hiểu lầm. Với page Amazon: Amazon là kênh tốt, Shopify là kênh bổ sung.
 - Không dùng số liệu đang bị tranh cãi/bị nền tảng phản bác.
-- Tháng 12/2026: không CTA "Comment TỪ KHOÁ". CTA mềm: save, share, follow, câu hỏi mở; bài Tool ghi "link in bio".
-  - Ngoại lệ page Ecom Finance: bài đánh dấu 🎯 trong plan dùng "Comment MARGIN" CHỈ KHI plan có dòng `ManyChat: READY`. Chưa có dòng đó → dùng "Free margin calculator: link in bio" (link profit.impmarketing.co/margin).
+- CTA thu lead (từ 08/12/2026, ManyChat đã chạy cho cả Ecom Finance và Amazon → Shopify): bài thu lead (🎯), bài Tool và mọi bài nhắc tới tool dùng "Comment MARGIN and we'll DM you the free calculator" ở caption, slide/beat cuối và lời đọc (ctaVo). KHÔNG ghi "link in bio" cho tool. Bài thường: CTA mềm (save, share, follow, câu hỏi mở).
 - Không ghi "Run by IMP". Không bao giờ dùng @impmarketing. Page IMP đúng: @impmarketingagency (chỉ dùng cho collab khi plan ghi rõ).
 - Không hứa thu nhập, không giật tít, không bịa số.
 - Không commit nội dung/plan vào repo public này.
