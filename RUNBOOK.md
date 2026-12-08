@@ -51,7 +51,7 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 - Viết cho người mới: làm theo mục "Dễ hiểu cho người mới" trong 00-social-guideline.md (giải thích mọi thuật ngữ, ví dụ tiền trước công thức sau, 1 ý/beat, tính từng bước).
 - Reel có voice over: mỗi beat thêm "vo" (lời đọc, câu ≤15 từ) và reel.ctaVo; reel.voice "am_michael"; music "lofi-1.mp3". render.mjs tự chạy voice.py (cần `pip install kokoro-onnx soundfile`; model tự tải từ GitHub) và cân âm lượng -14 LUFS.
 - Viz thêm: split {parts[{label,value,keep}],unit,total} · receipt {title,lines[{label,value,neg}],total{label,value}} · scale {min,max,unit,zones[{from,to,label,tone:bad|ok|good|great}],marker{value,label}} · timeline {points[{at,label,money:in|out}],span{from,to,label}} · dots {total,hl,label,hlLabel}.
-- Bài trong kho (04-posts có trạng thái "Sẵn sàng" và thư mục render sẵn) → đăng file có sẵn, không viết lại.
+- Trạng thái trong plan: "🟢 Sẵn sàng" = đã render sẵn trong `<page>/ready/<tên>/`, đăng nguyên file · "📝 Đã viết sẵn" = spec + caption chốt trong file 04-posts ghi ở dòng plan: lấy spec JSON trong file đó, render rồi đăng với caption trong file, KHÔNG viết lại · "Ý tưởng" = tự viết như bình thường. Đăng xong: đổi trạng thái thành "✅ Đã đăng · media <id>" và ghi media id vào file 04-posts đó.
 
 ## specs-format
 Reel: `{"page":"amazon","type":"reel","reel":{"music":"<file in engine/public/music>","beats":[{"text":"…*hl*…","sub":"…","big":true,"viz":{…}}],"cta":"…"}}`
