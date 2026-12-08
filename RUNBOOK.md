@@ -48,7 +48,10 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 - Gần cuối: "Do this this week: …" (1–3 hành động).
 - Kết (bài thường): "What finance question should we answer next? Drop it below."
 - Caption: câu hỏi → trả lời 1 dòng → 3–5 gạch đầu dòng → Source: … → CTA → 3–5 hashtag ngách.
-- Reel hiện chưa có voice over (engine chỉ có nhạc + chữ động). Chữ trên màn hình phải tự đọc hiểu được.
+- Viết cho người mới: làm theo mục "Dễ hiểu cho người mới" trong 00-social-guideline.md (giải thích mọi thuật ngữ, ví dụ tiền trước công thức sau, 1 ý/beat, tính từng bước).
+- Reel có voice over: mỗi beat thêm "vo" (lời đọc, câu ≤15 từ) và reel.ctaVo; reel.voice "am_michael"; music "lofi-1.mp3". render.mjs tự chạy voice.py (cần `pip install kokoro-onnx soundfile`; model tự tải từ GitHub) và cân âm lượng -14 LUFS.
+- Viz thêm: split {parts[{label,value,keep}],unit,total} · receipt {title,lines[{label,value,neg}],total{label,value}} · scale {min,max,unit,zones[{from,to,label,tone:bad|ok|good|great}],marker{value,label}} · timeline {points[{at,label,money:in|out}],span{from,to,label}} · dots {total,hl,label,hlLabel}.
+- Bài trong kho (04-posts có trạng thái "Sẵn sàng" và thư mục render sẵn) → đăng file có sẵn, không viết lại.
 
 ## specs-format
 Reel: `{"page":"amazon","type":"reel","reel":{"music":"<file in engine/public/music>","beats":[{"text":"…*hl*…","sub":"…","big":true,"viz":{…}}],"cta":"…"}}`
