@@ -29,7 +29,8 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 - Giá trị trước tiên: mỗi bài phải giúp người xem hiểu hoặc làm được điều gì đó (số liệu, cách làm, checklist).
 - Trung lập, tôn trọng mọi nền tảng (Amazon, Meta...) và brand/agency khác. Không chê, không mỉa mai, không doạ, không gây war, không câu từ dễ gây hiểu lầm. Với page Amazon: Amazon là kênh tốt, Shopify là kênh bổ sung.
 - Không dùng số liệu đang bị tranh cãi/bị nền tảng phản bác.
-- CTA thu lead (từ 08/12/2026, ManyChat đã chạy cho cả Ecom Finance và Amazon → Shopify): bài thu lead (🎯), bài Tool và mọi bài nhắc tới tool dùng "Comment MARGIN and we'll DM you the free calculator" ở caption, slide/beat cuối và lời đọc (ctaVo). KHÔNG ghi "link in bio" cho tool. Bài thường: CTA mềm (save, share, follow, câu hỏi mở).
+- Ngoại lệ Ecom Finance (từ 10/12/2026, page mới @ecom.financebase chưa nối ManyChat): dùng "Free margin calculator: link in bio" thay cho "Comment MARGIN" cho tới khi plan có dòng "ManyChat: READY".
+- CTA thu lead (từ 08/12/2026, ManyChat chạy cho Amazon → Shopify): bài thu lead (🎯), bài Tool và mọi bài nhắc tới tool dùng "Comment MARGIN and we'll DM you the free calculator" ở caption, slide/beat cuối và lời đọc (ctaVo). KHÔNG ghi "link in bio" cho tool. Bài thường: CTA mềm (save, share, follow, câu hỏi mở).
 - Không ghi "Run by IMP". Không bao giờ dùng @impmarketing. Page IMP đúng: @impmarketingagency (chỉ dùng cho collab khi plan ghi rõ).
 - Không hứa thu nhập, không giật tít, không bịa số.
 - Không commit nội dung/plan vào repo public này.
@@ -38,7 +39,7 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 | Page | Handle | Account id | Link bio |
 |---|---|---|---|
 | Amazon → Shopify | @amazon2shopify.imp | 17841467328654780 | https://profit.impmarketing.co |
-| Ecom Finance | @ecom.realmargin | 17841441493572798 | https://profit.impmarketing.co/margin |
+| Ecom Finance | @ecom.financebase | 17841479849407504 | https://profit.impmarketing.co/margin |
 
 ## Page Ecom Finance (01-ecom-finance, engine page "finance"): format Q&A
 - Hook = câu hỏi trong cột "Câu hỏi (hook)" của plan, giữ nguyên ý, ≤12 từ.
