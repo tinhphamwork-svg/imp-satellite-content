@@ -53,6 +53,12 @@ Repo này (public) chứa engine. Nội dung (plan, guideline, kho kiến thức
 - Viz thêm: split {parts[{label,value,keep}],unit,total} · receipt {title,lines[{label,value,neg}],total{label,value}} · scale {min,max,unit,zones[{from,to,label,tone:bad|ok|good|great}],marker{value,label}} · timeline {points[{at,label,money:in|out}],span{from,to,label}} · dots {total,hl,label,hlLabel}.
 - Trạng thái trong plan: "🟢 Sẵn sàng" = đã render sẵn trong `<page>/ready/<tên>/`, đăng nguyên file · "📝 Đã viết sẵn" = spec + caption chốt trong file 04-posts ghi ở dòng plan: lấy spec JSON trong file đó, render rồi đăng với caption trong file, KHÔNG viết lại · "Ý tưởng" = tự viết như bình thường. Đăng xong: đổi trạng thái thành "✅ Đã đăng · media <id>" và ghi media id vào file 04-posts đó.
 
+## Page Amazon → Shopify (03-amazon-to-shopify, engine page "amazon"): Reel có voice over (từ 11/12/2026)
+- Giống Ecom Finance: mỗi beat thêm "vo" (lời đọc, câu ≤15 từ, đọc được thành tiếng tự nhiên) và reel.ctaVo; reel.voice "am_michael"; music "lofi-1.mp3". KHÔNG dùng beatFrames (thời lượng beat lấy theo lời đọc). render.mjs tự chạy voice.py và cân -14 LUFS.
+- Lời đọc nói rõ hơn chữ trên màn hình, không đọc nguyên văn chữ; số đọc bằng chữ (vd "fifty to sixty percent"). Nguồn đọc ở ctaVo hoặc beat cuối.
+- Dài 25–45 giây (Trial Reel F7: 10–15 giây, 3–4 beat).
+- Reel đã viết sẵn trước 11/12 mà chưa có vo: thêm vo trước khi render.
+
 ## specs-format
 Reel: `{"page":"amazon","type":"reel","reel":{"music":"<file in engine/public/music>","beats":[{"text":"…*hl*…","sub":"…","big":true,"viz":{…}}],"cta":"…"}}`
 Carousel/ảnh đơn: `{"page":"amazon","type":"carousel","slides":[{"kind":"cover|point|quote|end","label":"…","title":"…","body":"…","viz":{…}}]}` (ảnh đơn = 1 slide kind "point")
